@@ -1,4 +1,4 @@
-{% set version = "1.2.4" %}
+{% set version = "1.3.11" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/vpc_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/vpc/vpc_{{ version }}.tar.gz
-  sha256: ad9539def27ee121d3dee55ef92e9c99d5e9961109ffdac198c1e591f1fbddd6
+  sha256: b2d9a771496a3fcd70abc8a0216d4fd3262233c2de6a6ae45b0bdfb38a44e794
 
 build:
   number: 0
