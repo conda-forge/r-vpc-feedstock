@@ -3,7 +3,7 @@
 
 package:
   name: r-vpc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b2d9a771496a3fcd70abc8a0216d4fd3262233c2de6a6ae45b0bdfb38a44e794
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
